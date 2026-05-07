@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Perulangan JavaScript</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #fdf2f8, #fce7f3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            text-align: center;
+            width: 500px;
+        }
+
+        h2 {
+            color: #be185d;
+            margin-bottom: 15px;
+        }
+
+        .hasil {
+            text-align: left;
+            margin-top: 10px;
+            color: #444;
+            max-height: 200px;
+            overflow-y: auto;
+            padding: 10px;
+            border: 1px solid #fbcfe8;
+            border-radius: 10px;
+            background: #fff7fb;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 12px;
+            background: #f472b6;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ec4899;
+        }
+
+        .btn-secondary {
+            background: #fce7f3;
+            color: #374151;
+        }
+
+        .btn-secondary:hover {
+            background: #fbcfe8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Perulangan For 💗</h2>
+
+    <div id="output" class="hasil"></div>
+
+    <a href="index.html" class="btn">← Kembali ke Index</a>
+   <a href="perulangan.html" class="btn"> Kembali ke Halaman Awal</a>
+</div>
+
+<script>
+let output = "";
+
+for (let i = 0; i < 10; i++) {
+    output += "<p>Perulangan ke-" + i + "</p>";
+}
+
+document.getElementById("output").innerHTML = output;
+</script>
+
+</body>
+</html>

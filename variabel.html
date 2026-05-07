@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Variabel dalam Javascript</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #fde2e4, #fad2e1);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background-color: #fff0f5;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+        }
+
+        h1 {
+            text-align: center;
+            color: #d16b86;
+        }
+
+        p {
+            line-height: 1.8;
+            border-bottom: 1px solid #f7c6d9;
+            padding: 6px 0;
+            color: #444;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #c75b7a;
+        }
+
+        #welcome {
+            text-align: center;
+            font-size: 18px;
+            color: #d16b86;
+            margin-bottom: 20px;
+        }
+
+        .nav {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .nav a {
+            display: inline-block;
+            padding: 10px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            background: #f8c8dc;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            background: #f4b6cd;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Data Sekolah</h1>
+    <div id="welcome"></div>
+    <div id="dataSekolah"></div>
+
+    <div class="nav">
+        <a href="index.html">← Kembali ke Index</a>
+    </div>
+</div>
+
+<script>
+var name = "SMKN 1 PURWOKERTO";
+var alamat = "Jl. DR. Soeparno No.29 Purwokerto Wetan";
+var jurusan = "Akuntansi dan Keuangan Lembaga (AKL), Manajemen Perkantoran dan Layanan Bisnis (MPLB), Pemasaran (PM), Teknologi Farmasi (TF), Desain Komunikasi Visual (DKV), Pengembangan Perangkat Lunak dan Gim (PPLG), Teknik Komputer Jaringan dan Telekomunikasi (TJKT)";
+var visitorCount = 2128;
+var url = "https://s.id/smkn1purwokerto";
+var guru = "145";
+var eskul = "Pramuka, Paskibra, PKS, PMR, PIK-R, Kapa narkoba, Teater, Merpati Putih, Voli, Basket, Futsal, Handball, Archery, Badminton, Rohis, Rohkriskat, Seni Tari, Musik, Pecinta Alam, Bahasa Jepang, Bahasa Mandarin, Bahasa Inggris, Seni Kriya, Mata Lensa";
+var fasilitas = "Lapangan Bola, Lapangan Basket, Perpustakaan, Taman, Gazebo, Laboratorium Jurusan, Gedung Serbaguna, Masjid, Workshop, Kantin, Toilet, Ruang Podcast";
+var tu = "20";
+var kepsek = "Drs. Witoto";
+var kapro = "Ichsan Romdhona, S.Pd (TJKT), Widiastusi, S.Pd (MPLB), Menik Mugiwati, S.Pd (PM), Eva Nurvaizah, S.Kom (PPLG), Alifah Purnami, S.E (AKL), apt. Titis Arum Ika Yuniastuti, S.Farm (TF), Titi Endri Astuti, S.Kom (DKV)";
+var walas = "Bu Dwi Prastanti Fajriatun S.Pd";
+var wali = "Bu Dwi Prastanti Fajriatun S.Pd";
+
+var nama = prompt("Karena kamu memilih ke SMKN 1 Purwokerto, maka sebutkan namamu!", "");
+
+if (nama) {
+    document.getElementById("welcome").innerText = "Selamat Datang " + nama;
+}
+
+var yakin = confirm("Apakah kamu yakin akan menuju ke website sekolah saya? Apabila YES akan menuju website S.id Apabila NO akan menuju website coding pribadi.");
+
+if (yakin) {
+    window.open(url, "_blank");
+} else {
+    var output = "";
+
+    output += "<p><span class='label'>Nama Situs:</span> " + name + "</p>";
+    output += "<p><span class='label'>Alamat:</span> " + alamat + "</p>";
+    output += "<p><span class='label'>Jurusan:</span> " + jurusan + "</p>";
+    output += "<p><span class='label'>Jumlah Siswa:</span> " + visitorCount + "</p>";
+    output += "<p><span class='label'>URL:</span> " + url + "</p>";
+    output += "<p><span class='label'>Jumlah Guru:</span> " + guru + "</p>";
+    output += "<p><span class='label'>Eskul:</span> " + eskul + "</p>";
+    output += "<p><span class='label'>Fasilitas:</span> " + fasilitas + "</p>";
+    output += "<p><span class='label'>Tenaga Pendidik:</span> " + tu + "</p>";
+    output += "<p><span class='label'>Kepala Sekolah:</span> " + kepsek + "</p>";
+    output += "<p><span class='label'>Kapro:</span> " + kapro + "</p>";
+    output += "<p><span class='label'>Wali Kelas:</span> " + walas + "</p>";
+    output += "<p><span class='label'>Guru Wali:</span> " + wali + "</p>";
+
+    document.getElementById("dataSekolah").innerHTML = output;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Operator Aritmatika</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fdf2f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 320px;
+        }
+
+        h2 {
+            color: #be185d;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #f9a8d4;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 10px;
+            background: #f472b6;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #ec4899;
+        }
+
+        .result {
+            margin-top: 15px;
+            text-align: left;
+            color: #444;
+        }
+
+        .link {
+            display: block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #db2777;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Hitung Aritmatika 💗</h2>
+
+    <input type="number" id="a" placeholder="Masukkan angka pertama">
+    <input type="number" id="b" placeholder="Masukkan angka kedua">
+
+    <button onclick="hitung()">Hitung</button>
+
+    <div class="result" id="hasil"></div>
+
+    <a href="operator.html" class="link">← Kembali ke Halaman Awal</a>
+    <a href="index.html" class="link">← Kembali ke Index</a>
+</div>
+
+<script>
+function hitung() {
+    var a = parseFloat(document.getElementById("a").value);
+    var b = parseFloat(document.getElementById("b").value);
+
+    if (isNaN(a) || isNaN(b)) {
+        alert("Masukkan angka yang valid!");
+        return;
+    }
+
+    var hasil = `
+        ${a} - ${b} = ${a - b}<br>
+        ${a} * ${b} = ${a * b}<br>
+        ${a} ** ${b} = ${a ** b}<br>
+        ${a} / ${b} = ${a / b}<br>
+        ${a} % ${b} = ${a % b}
+    `;
+
+    document.getElementById("hasil").innerHTML = hasil;
+}
+</script>
+
+</body>
+</html>

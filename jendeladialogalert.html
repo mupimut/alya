@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dialog Alert</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #fbcfe8, #f9a8d4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #e293b6;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            background: #f472b6;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #df90b7;
+        }
+
+        .link {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #ee85b4;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Alert</h2>
+    <button class="btn" onclick="tampilAlert()">Klik Tombol Ini</button>
+    <br>
+    <p><a href="jendela.html" class="link">← Kembali ke Halaman Awal</a></p>
+     <p><a href="index.html" class="link">← Kembali ke Index</a></p>
+</div>
+
+<script>
+function tampilAlert() {
+    alert("Tombol diklik!");
+}
+</script>
+
+</body>
+</html>

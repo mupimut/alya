@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Luas Bola</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:20px;
+            background-color:#fff0f5;
+            background-image: repeating-linear-gradient(0deg, rgba(204,102,153,0.1) 0, rgba(204,102,153,0.1) 1px, transparent 1px, transparent 40px),
+                              repeating-linear-gradient(90deg, rgba(204,102,153,0.1) 0, rgba(204,102,153,0.1) 1px, transparent 1px, transparent 40px);
+            display:flex;
+            justify-content:center;
+            align-items:flex-start;
+            min-height:100vh;
+            padding-top:50px;
+        }
+
+        .card {
+            display:none;
+            background: rgba(255,228,236,0.95);
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+            max-width:400px;
+            width:100%;
+
+            /* tambahan penting */
+            display:flex;
+            flex-direction:column;
+        }
+
+        .icon {
+            font-size:60px;
+            margin-bottom:15px;
+            text-align:center;
+        }
+
+        .section {
+            margin:12px 0;
+            font-size:18px;
+        }
+
+        .label {
+            font-weight:bold;
+            font-size:20px;
+            color:#993366;
+            margin-bottom:5px;
+        }
+
+        .value {
+            font-size:18px;
+            color:#333;
+            margin-left:10px;
+        }
+
+        .hasil {
+            font-weight:bold;
+            font-size:22px;
+            color:#993366;
+            margin-top:15px;
+        }
+
+        .nav {
+            margin-top: auto; /* ini yang bikin turun ke bawah */
+            padding-top: 20px;
+            text-align:center;
+        }
+
+        .nav a {
+            display:inline-block;
+            margin:5px;
+            padding:10px 15px;
+            border-radius:10px;
+            text-decoration:none;
+            background:#fbcfe8;
+            color:#374151;
+            transition:0.3s;
+        }
+
+        .nav a:hover {
+            background:#f9a8d4;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card" id="hasilCard">
+    <div class="icon">⚽</div>
+
+    <div class="section">
+        <div class="label">Rumus</div>
+        <div class="value" id="rumusUmum"></div>
+    </div>
+
+    <div class="section">
+        <div class="label">Input</div>
+        <div class="value" id="inputan"></div>
+    </div>
+
+    <div class="section">
+        <div class="label">Rumus dengan angka</div>
+        <div class="value" id="rumusAngka"></div>
+    </div>
+
+    <div class="section">
+        <div class="label">Hasil</div>
+        <div class="hasil" id="hasil"></div>
+    </div>
+
+    <!-- sekarang ini beneran di bawah -->
+    <div class="nav">
+        <a href="bangun2.html">← Halaman Utama</a>
+        <a href="index.html">← Index</a>
+    </div>
+</div>
+
+<script>
+function hitungLuasBola() {
+    let r = parseFloat(prompt("Masukkan jari-jari (r):"));
+    if(isNaN(r)){ alert("Input tidak valid!"); return; }
+
+    let L = 4*Math.PI*r**2;
+    L = L.toFixed(2);
+
+    document.getElementById('rumusUmum').innerHTML="L = 4 × π × r²";
+    document.getElementById('inputan').innerHTML=`r = ${r}`;
+    document.getElementById('rumusAngka').innerHTML=`L = 4 × π × ${r}²`;
+    document.getElementById('hasil').innerHTML=L;
+
+    document.getElementById('hasilCard').style.display="flex";
+}
+window.onload = hitungLuasBola;
+</script>
+
+</body>
+</html>

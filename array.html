@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Array dan Perulangan</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe4ec;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px;
+        }
+
+        .container {
+            background: #fff0f5;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #d63384;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #b83280;
+            margin-top: 20px;
+        }
+
+        ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        .nav {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .nav a {
+            display: inline-block;
+            padding: 10px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            background: #fbcfe8;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            background: #f9a8d4;
+        }
+
+        .nav a:active {
+            background: #f472b6;
+            transform: scale(0.97);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Array dan Perulangan</h2>
+
+    <script>
+        // membuat array
+        var sekolah = ["SD", "SMP", "SMK", "UNIVERSITAS"];
+
+        document.write("<h3>Nama Sekolah Saya:</h3>");
+        document.write("<ol>");
+        for(let i = 0; i < sekolah.length; i++){
+            document.write(`<li>${ sekolah[i] }</li>`);
+        }
+        document.write("</ol>");
+
+        sekolah[0] = "SDN 1 PLIKEN";
+        sekolah[1] = "SMP ISLAM KEMBARAN";
+        sekolah[2] = "SMKN 1 PURWOKERTO";
+        sekolah[3] = "UNIVERSITAS INDONESIA";
+
+        document.write("<h3>Setelah diubah:</h3>");
+        document.write("<ol>");
+        for(let i = 0; i < sekolah.length; i++){
+            document.write(`<li>${ sekolah[i] }</li>`);
+        }
+        document.write("</ol>");
+
+        sekolah[0] = "SEKOLAH IDAMAN";
+        sekolah[1] = "SEKOLAH NYAMAN";
+
+        document.write("<h3>Setelah diubah lagi:</h3>");
+        document.write("<ol>");
+        for(let i = 0; i < sekolah.length; i++){
+            document.write(`<li>${ sekolah[i] }</li>`);
+        }
+        document.write("</ol>");
+
+        delete sekolah[2];
+        delete sekolah[3];
+
+        document.write("<h3>Setelah dihapus:</h3>");
+        document.write("<ol>");
+        for(let i = 0; i < sekolah.length; i++){
+            document.write(`<li>${ sekolah[i] }</li>`);
+        }
+        document.write("</ol>");
+    </script>
+
+    <div class="nav">
+        <a href="index.html">← Kembali ke Index</a>
+    </div>
+</div>
+
+</body>
+</html>

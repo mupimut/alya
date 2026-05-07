@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Perbandingan Dua Bilangan</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:20px;
+            background-color:#fff0f5;
+            display:flex;
+            justify-content:center;
+            align-items:flex-start;
+            min-height:100vh;
+            padding-top:50px;
+        }
+
+        .card {
+            background: rgba(255,228,236,0.95);
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+            max-width:450px;
+            width:100%;
+            display:flex;
+            flex-direction:column;
+        }
+
+        h2 {
+            text-align:center;
+            color:#993366;
+            margin-bottom:20px;
+        }
+
+        .hasil {
+            white-space: pre-line;
+            font-size:18px;
+            color:#333;
+        }
+
+        .nav {
+            margin-top:auto;
+            padding-top:20px;
+            text-align:center;
+        }
+
+        .nav a {
+            display:inline-block;
+            margin:5px;
+            padding:10px 15px;
+            border-radius:10px;
+            text-decoration:none;
+            background:#fbcfe8;
+            color:#374151;
+            transition:0.3s;
+        }
+
+        .nav a:hover {
+            background:#f9a8d4;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Perbandingan Dua Bilangan</h2>
+    <div class="hasil" id="output"></div>
+
+    <!-- tombol kembali -->
+    <div class="nav">
+        <a href="index.html">← Kembali ke Index</a>
+        <a href="operator.html" class="link">← Kembali ke Halaman Awal</a>
+    </div>
+</div>
+
+<script>
+let a = Number(prompt("Masukkan bilangan A:"));
+let b = Number(prompt("Masukkan bilangan B:"));
+
+let hasil = "";
+
+if (isNaN(a) || isNaN(b)) {
+    hasil = "Input tidak valid! Harap masukkan angka.";
+} else {
+    hasil += "Bilangan A = " + a + "\n";
+    hasil += "Bilangan B = " + b + "\n\n";
+
+    hasil += "=== OPERATOR PERBANDINGAN ===\n";
+    hasil += a + " > " + b + " = " + (a > b) + "\n";
+    hasil += a + " < " + b + " = " + (a < b) + "\n";
+    hasil += a + " == " + b + " = " + (a == b) + "\n";
+    hasil += a + " >= " + b + " = " + (a >= b) + "\n";
+    hasil += a + " <= " + b + " = " + (a <= b) + "\n\n";
+
+    hasil += "=== OPERATOR LOGIKA ===\n";
+    hasil += "(" + a + " > 0) AND (" + b + " > 0) = " + ((a > 0) && (b > 0)) + "\n";
+    hasil += "(" + a + " > 0) OR (" + b + " > 0) = " + ((a > 0) || (b > 0)) + "\n";
+    hasil += "Negasi !(A > B) = " + (!(a > b)) + "\n";
+
+    let xor = (a > b) !== (a < b);
+    hasil += "XOR (A > B) = " + xor + "\n";
+}
+
+document.getElementById("output").textContent = hasil;
+</script>
+
+</body>
+</html>

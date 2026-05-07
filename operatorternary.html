@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Operator Ternary</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fdf2f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 320px;
+        }
+
+        h2 {
+            color: #be185d;
+        }
+
+        .result {
+            margin-top: 15px;
+            font-size: 16px;
+            color: #444;
+        }
+
+        .link {
+            display: block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #db2777;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Verifikasi Umur</h2>
+    <div class="result" id="hasil">Menunggu jawaban...</div>
+
+  <a href="operator.html" class="link">← Kembali ke Halaman Awal</a>
+    <a href="index.html" class="link">← Kembali ke Index</a>
+</div>
+
+<script>
+    var pertanyaan = confirm("Apakah kamu berumur di atas 15 tahun?");
+
+    var hasil = pertanyaan 
+        ? "Selamat datang Kamu boleh masuk." 
+        : "Maaf Kamu tidak boleh di sini.";
+
+    document.getElementById("hasil").innerText = hasil;
+</script>
+
+</body>
+</html>

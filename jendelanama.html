@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dialog Prompt</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe4ec;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #fff0f5;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 300px;
+        }
+
+        h2 {
+            color: #d63384;
+        }
+
+        p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            background: #fbcfe8;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #f9a8d4;
+        }
+
+        a:active {
+            background: #f472b6;
+            transform: scale(0.97);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Dialog Prompt</h2>
+
+    <script>
+        var nama = prompt("Siapa nama kamu?", "");
+        document.write("<p>Hello " + nama + "</p>");
+    </script>
+
+    <a href="jendela.html" class="link">← Kembali ke Halaman Awal</a>
+    <a href="index.html">← Kembali ke Index</a>
+</div>
+
+</body>
+</html>

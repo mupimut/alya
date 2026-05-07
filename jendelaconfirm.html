@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dialog Confirm</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #fbcfe8, #f9a8d4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 400px;
+        }
+
+        h2 {
+            color: #db2777;
+        }
+
+        p {
+            color: #444;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            background: #f472b6;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ec4899;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="content">
+    <h2>Menunggu pilihan...</h2>
+</div>
+
+<script>
+    var yakin = confirm("Apakah kamu yakin akan mengunjungi website ini?");
+
+    var content = document.getElementById("content");
+
+    if (yakin) {
+        window.open("https://www.petanikode.com", "_blank");
+        content.innerHTML = `
+            <h2>Terima kasih 💖</h2>
+            <p>Website petani code telah dibuka di tab baru.</p>
+            <a href="jendela.html" class="btn">← Kembali ke Halaman Awal</a>
+            <a href="index.html" class="btn">← Kembali ke Index</a>
+        `;
+    } else {
+        content.innerHTML = `
+            <h2>Baiklah 😊</h2>
+            <p>Kamu tetap di halaman ini.</p>
+           <p><a href="jendela.html" class="btn">← Kembali ke Halaman Awal</a>
+            <p> <a href="index.html" class="btn">← Kembali ke Index</a>
+        `;
+    }
+</script>
+
+</body>
+</html>
